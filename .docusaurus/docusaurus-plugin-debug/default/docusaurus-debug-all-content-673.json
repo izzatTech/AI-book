@@ -1,0 +1,699 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "loadedVersions": [
+        {
+          "versionName": "current",
+          "label": "Next",
+          "banner": null,
+          "badge": false,
+          "noIndex": false,
+          "className": "docs-version-current",
+          "path": "/docs",
+          "tagsPath": "/docs/tags",
+          "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs",
+          "editUrlLocalized": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/i18n/en/docusaurus-plugin-content-docs/current",
+          "isLast": true,
+          "routePriority": -1,
+          "sidebarFilePath": "C:\\Users\\TLS\\OneDrive\\Desktop\\ai-text-book\\sidebars.js",
+          "contentPath": "C:\\Users\\TLS\\OneDrive\\Desktop\\ai-text-book\\docs",
+          "contentPathLocalized": "C:\\Users\\TLS\\OneDrive\\Desktop\\ai-text-book\\i18n\\en\\docusaurus-plugin-content-docs\\current",
+          "docs": [
+            {
+              "unversionedId": "module1/chapter1",
+              "id": "module1/chapter1",
+              "title": "What is Physical AI and Embodied Intelligence",
+              "description": "\\n\\n# Chapter 1\\n\\n---",
+              "source": "@site/docs/module1/chapter1.mdx",
+              "sourceDirName": "module1",
+              "slug": "/module1/chapter1",
+              "permalink": "/docs/module1/chapter1",
+              "draft": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module1/chapter1.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 1,
+              "frontMatter": {
+                "id": "chapter1",
+                "title": "What is Physical AI and Embodied Intelligence",
+                "sidebar_label": "Chapter 1",
+                "sidebar_position": 1
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Module 1 Overview",
+                "permalink": "/docs/module1/"
+              },
+              "next": {
+                "title": "Chapter 2",
+                "permalink": "/docs/module1/chapter2"
+              }
+            },
+            {
+              "unversionedId": "module1/chapter2",
+              "id": "module1/chapter2",
+              "title": "Robotics Hardware - Sensors and Actuators",
+              "description": "\\n\\n# Chapter 2\\n\\n---",
+              "source": "@site/docs/module1/chapter2.mdx",
+              "sourceDirName": "module1",
+              "slug": "/module1/chapter2",
+              "permalink": "/docs/module1/chapter2",
+              "draft": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module1/chapter2.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 2,
+              "frontMatter": {
+                "id": "chapter2",
+                "title": "Robotics Hardware - Sensors and Actuators",
+                "sidebar_label": "Chapter 2",
+                "sidebar_position": 2
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Chapter 1",
+                "permalink": "/docs/module1/chapter1"
+              },
+              "next": {
+                "title": "Module 2 Overview",
+                "permalink": "/docs/module2/"
+              }
+            },
+            {
+              "unversionedId": "module1/module1-overview",
+              "id": "module1/module1-overview",
+              "title": "Module 1: Introduction to Physical AI Overview",
+              "description": "This page provides an overview of the module and its architecture.",
+              "source": "@site/docs/module1/index.mdx",
+              "sourceDirName": "module1",
+              "slug": "/module1/",
+              "permalink": "/docs/module1/",
+              "draft": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module1/index.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 0,
+              "frontMatter": {
+                "id": "module1-overview",
+                "title": "Module 1: Introduction to Physical AI Overview",
+                "sidebar_label": "Module 1 Overview",
+                "sidebar_position": 0
+              },
+              "sidebar": "tutorialSidebar",
+              "next": {
+                "title": "Chapter 1",
+                "permalink": "/docs/module1/chapter1"
+              }
+            },
+            {
+              "unversionedId": "module2/chapter3",
+              "id": "module2/chapter3",
+              "title": "ROS 2 Architecture - Nodes, Topics, Services",
+              "description": "\\n\\n# Chapter 3\\n\\n---",
+              "source": "@site/docs/module2/chapter3.mdx",
+              "sourceDirName": "module2",
+              "slug": "/module2/chapter3",
+              "permalink": "/docs/module2/chapter3",
+              "draft": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module2/chapter3.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 3,
+              "frontMatter": {
+                "id": "chapter3",
+                "title": "ROS 2 Architecture - Nodes, Topics, Services",
+                "sidebar_label": "Chapter 3",
+                "sidebar_position": 3
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Module 2 Overview",
+                "permalink": "/docs/module2/"
+              },
+              "next": {
+                "title": "Chapter 4",
+                "permalink": "/docs/module2/chapter4"
+              }
+            },
+            {
+              "unversionedId": "module2/chapter4",
+              "id": "module2/chapter4",
+              "title": "Building ROS 2 Packages with Python",
+              "description": "\\n\\n# Chapter 4\\n\\n---",
+              "source": "@site/docs/module2/chapter4.mdx",
+              "sourceDirName": "module2",
+              "slug": "/module2/chapter4",
+              "permalink": "/docs/module2/chapter4",
+              "draft": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module2/chapter4.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 4,
+              "frontMatter": {
+                "id": "chapter4",
+                "title": "Building ROS 2 Packages with Python",
+                "sidebar_label": "Chapter 4",
+                "sidebar_position": 4
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Chapter 3",
+                "permalink": "/docs/module2/chapter3"
+              },
+              "next": {
+                "title": "Chapter 5",
+                "permalink": "/docs/module2/chapter5"
+              }
+            },
+            {
+              "unversionedId": "module2/chapter5",
+              "id": "module2/chapter5",
+              "title": "Robot Description with URDF",
+              "description": "\\n\\n# Chapter 5\\n\\n---",
+              "source": "@site/docs/module2/chapter5.mdx",
+              "sourceDirName": "module2",
+              "slug": "/module2/chapter5",
+              "permalink": "/docs/module2/chapter5",
+              "draft": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module2/chapter5.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 5,
+              "frontMatter": {
+                "id": "chapter5",
+                "title": "Robot Description with URDF",
+                "sidebar_label": "Chapter 5",
+                "sidebar_position": 5
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Chapter 4",
+                "permalink": "/docs/module2/chapter4"
+              },
+              "next": {
+                "title": "Module 3 Overview",
+                "permalink": "/docs/module3/"
+              }
+            },
+            {
+              "unversionedId": "module2/module2-overview",
+              "id": "module2/module2-overview",
+              "title": "Module 2: ROS 2 Fundamentals Overview",
+              "description": "This page provides an overview of the module and its architecture.",
+              "source": "@site/docs/module2/index.mdx",
+              "sourceDirName": "module2",
+              "slug": "/module2/",
+              "permalink": "/docs/module2/",
+              "draft": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module2/index.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 0,
+              "frontMatter": {
+                "id": "module2-overview",
+                "title": "Module 2: ROS 2 Fundamentals Overview",
+                "sidebar_label": "Module 2 Overview",
+                "sidebar_position": 0
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Chapter 2",
+                "permalink": "/docs/module1/chapter2"
+              },
+              "next": {
+                "title": "Chapter 3",
+                "permalink": "/docs/module2/chapter3"
+              }
+            },
+            {
+              "unversionedId": "module3/chapter6",
+              "id": "module3/chapter6",
+              "title": "Gazebo - Physics Simulation Basics",
+              "description": "\\n\\n# Chapter 6\\n\\n---",
+              "source": "@site/docs/module3/chapter6.mdx",
+              "sourceDirName": "module3",
+              "slug": "/module3/chapter6",
+              "permalink": "/docs/module3/chapter6",
+              "draft": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module3/chapter6.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 6,
+              "frontMatter": {
+                "id": "chapter6",
+                "title": "Gazebo - Physics Simulation Basics",
+                "sidebar_label": "Chapter 6",
+                "sidebar_position": 6
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Module 3 Overview",
+                "permalink": "/docs/module3/"
+              },
+              "next": {
+                "title": "Chapter 7",
+                "permalink": "/docs/module3/chapter7"
+              }
+            },
+            {
+              "unversionedId": "module3/chapter7",
+              "id": "module3/chapter7",
+              "title": "Unity for High-Fidelity Robot Visualization",
+              "description": "\\n\\n# Chapter 7\\n\\n---",
+              "source": "@site/docs/module3/chapter7.mdx",
+              "sourceDirName": "module3",
+              "slug": "/module3/chapter7",
+              "permalink": "/docs/module3/chapter7",
+              "draft": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module3/chapter7.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 7,
+              "frontMatter": {
+                "id": "chapter7",
+                "title": "Unity for High-Fidelity Robot Visualization",
+                "sidebar_label": "Chapter 7",
+                "sidebar_position": 7
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Chapter 6",
+                "permalink": "/docs/module3/chapter6"
+              },
+              "next": {
+                "title": "Module 4 Overview",
+                "permalink": "/docs/module4/"
+              }
+            },
+            {
+              "unversionedId": "module3/module3-overview",
+              "id": "module3/module3-overview",
+              "title": "Module 3: Robot Simulation Overview",
+              "description": "This page provides an overview of the module and its architecture.",
+              "source": "@site/docs/module3/index.mdx",
+              "sourceDirName": "module3",
+              "slug": "/module3/",
+              "permalink": "/docs/module3/",
+              "draft": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module3/index.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 0,
+              "frontMatter": {
+                "id": "module3-overview",
+                "title": "Module 3: Robot Simulation Overview",
+                "sidebar_label": "Module 3 Overview",
+                "sidebar_position": 0
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Chapter 5",
+                "permalink": "/docs/module2/chapter5"
+              },
+              "next": {
+                "title": "Chapter 6",
+                "permalink": "/docs/module3/chapter6"
+              }
+            },
+            {
+              "unversionedId": "module4/chapter10",
+              "id": "module4/chapter10",
+              "title": "Nav2 - Path Planning for Humanoids",
+              "description": "\\n\\n# Chapter 10\\n\\n---",
+              "source": "@site/docs/module4/chapter10.mdx",
+              "sourceDirName": "module4",
+              "slug": "/module4/chapter10",
+              "permalink": "/docs/module4/chapter10",
+              "draft": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module4/chapter10.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 10,
+              "frontMatter": {
+                "id": "chapter10",
+                "title": "Nav2 - Path Planning for Humanoids",
+                "sidebar_label": "Chapter 10",
+                "sidebar_position": 10
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Chapter 9",
+                "permalink": "/docs/module4/chapter9"
+              },
+              "next": {
+                "title": "Module 5 Overview",
+                "permalink": "/docs/module5/"
+              }
+            },
+            {
+              "unversionedId": "module4/chapter8",
+              "id": "module4/chapter8",
+              "title": "NVIDIA Isaac Sim Introduction",
+              "description": "\\n\\n# Chapter 8\\n\\n---",
+              "source": "@site/docs/module4/chapter8.mdx",
+              "sourceDirName": "module4",
+              "slug": "/module4/chapter8",
+              "permalink": "/docs/module4/chapter8",
+              "draft": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module4/chapter8.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 8,
+              "frontMatter": {
+                "id": "chapter8",
+                "title": "NVIDIA Isaac Sim Introduction",
+                "sidebar_label": "Chapter 8",
+                "sidebar_position": 8
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Module 4 Overview",
+                "permalink": "/docs/module4/"
+              },
+              "next": {
+                "title": "Chapter 9",
+                "permalink": "/docs/module4/chapter9"
+              }
+            },
+            {
+              "unversionedId": "module4/chapter9",
+              "id": "module4/chapter9",
+              "title": "Isaac ROS - Perception and VSLAM",
+              "description": "\\n\\n# Chapter 9\\n\\n---",
+              "source": "@site/docs/module4/chapter9.mdx",
+              "sourceDirName": "module4",
+              "slug": "/module4/chapter9",
+              "permalink": "/docs/module4/chapter9",
+              "draft": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module4/chapter9.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 9,
+              "frontMatter": {
+                "id": "chapter9",
+                "title": "Isaac ROS - Perception and VSLAM",
+                "sidebar_label": "Chapter 9",
+                "sidebar_position": 9
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Chapter 8",
+                "permalink": "/docs/module4/chapter8"
+              },
+              "next": {
+                "title": "Chapter 10",
+                "permalink": "/docs/module4/chapter10"
+              }
+            },
+            {
+              "unversionedId": "module4/module4-overview",
+              "id": "module4/module4-overview",
+              "title": "Module 4: NVIDIA Isaac Platform Overview",
+              "description": "This page provides an overview of the module and its architecture.",
+              "source": "@site/docs/module4/index.mdx",
+              "sourceDirName": "module4",
+              "slug": "/module4/",
+              "permalink": "/docs/module4/",
+              "draft": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module4/index.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 0,
+              "frontMatter": {
+                "id": "module4-overview",
+                "title": "Module 4: NVIDIA Isaac Platform Overview",
+                "sidebar_label": "Module 4 Overview",
+                "sidebar_position": 0
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Chapter 7",
+                "permalink": "/docs/module3/chapter7"
+              },
+              "next": {
+                "title": "Chapter 8",
+                "permalink": "/docs/module4/chapter8"
+              }
+            },
+            {
+              "unversionedId": "module5/chapter11",
+              "id": "module5/chapter11",
+              "title": "Humanoid Kinematics and Locomotion",
+              "description": "\\n\\n# Chapter 11\\n\\n---",
+              "source": "@site/docs/module5/chapter11.mdx",
+              "sourceDirName": "module5",
+              "slug": "/module5/chapter11",
+              "permalink": "/docs/module5/chapter11",
+              "draft": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module5/chapter11.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 11,
+              "frontMatter": {
+                "id": "chapter11",
+                "title": "Humanoid Kinematics and Locomotion",
+                "sidebar_label": "Chapter 11",
+                "sidebar_position": 11
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Module 5 Overview",
+                "permalink": "/docs/module5/"
+              },
+              "next": {
+                "title": "Chapter 12",
+                "permalink": "/docs/module5/chapter12"
+              }
+            },
+            {
+              "unversionedId": "module5/chapter12",
+              "id": "module5/chapter12",
+              "title": "Manipulation and Grasping",
+              "description": "\\n\\n# Chapter 12\\n\\n---",
+              "source": "@site/docs/module5/chapter12.mdx",
+              "sourceDirName": "module5",
+              "slug": "/module5/chapter12",
+              "permalink": "/docs/module5/chapter12",
+              "draft": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module5/chapter12.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 12,
+              "frontMatter": {
+                "id": "chapter12",
+                "title": "Manipulation and Grasping",
+                "sidebar_label": "Chapter 12",
+                "sidebar_position": 12
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Chapter 11",
+                "permalink": "/docs/module5/chapter11"
+              },
+              "next": {
+                "title": "Chapter 13",
+                "permalink": "/docs/module5/chapter13"
+              }
+            },
+            {
+              "unversionedId": "module5/chapter13",
+              "id": "module5/chapter13",
+              "title": "Conversational Robotics with LLMs",
+              "description": "\\n\\n# Chapter 13\\n\\n---",
+              "source": "@site/docs/module5/chapter13.mdx",
+              "sourceDirName": "module5",
+              "slug": "/module5/chapter13",
+              "permalink": "/docs/module5/chapter13",
+              "draft": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module5/chapter13.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 13,
+              "frontMatter": {
+                "id": "chapter13",
+                "title": "Conversational Robotics with LLMs",
+                "sidebar_label": "Chapter 13",
+                "sidebar_position": 13
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Chapter 12",
+                "permalink": "/docs/module5/chapter12"
+              }
+            },
+            {
+              "unversionedId": "module5/module5-overview",
+              "id": "module5/module5-overview",
+              "title": "Module 5: Advanced Humanoid Robotics Overview",
+              "description": "This page provides an overview of the module and its architecture.",
+              "source": "@site/docs/module5/index.mdx",
+              "sourceDirName": "module5",
+              "slug": "/module5/",
+              "permalink": "/docs/module5/",
+              "draft": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module5/index.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 0,
+              "frontMatter": {
+                "id": "module5-overview",
+                "title": "Module 5: Advanced Humanoid Robotics Overview",
+                "sidebar_label": "Module 5 Overview",
+                "sidebar_position": 0
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Chapter 10",
+                "permalink": "/docs/module4/chapter10"
+              },
+              "next": {
+                "title": "Chapter 11",
+                "permalink": "/docs/module5/chapter11"
+              }
+            }
+          ],
+          "drafts": [],
+          "sidebars": {
+            "tutorialSidebar": [
+              {
+                "type": "category",
+                "label": "Module 1: Introduction to Physical AI",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "module1/module1-overview"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module1/chapter1"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module1/chapter2"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              },
+              {
+                "type": "category",
+                "label": "Module 2: ROS 2 Fundamentals",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "module2/module2-overview"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module2/chapter3"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module2/chapter4"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module2/chapter5"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              },
+              {
+                "type": "category",
+                "label": "Module 3: Robot Simulation",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "module3/module3-overview"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module3/chapter6"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module3/chapter7"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              },
+              {
+                "type": "category",
+                "label": "Module 4: NVIDIA Isaac Platform",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "module4/module4-overview"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module4/chapter8"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module4/chapter9"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module4/chapter10"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              },
+              {
+                "type": "category",
+                "label": "Module 5: Advanced Humanoid Robotics",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "module5/module5-overview"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module5/chapter11"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module5/chapter12"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module5/chapter13"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "docusaurus-plugin-content-blog": {
+    "default": {
+      "blogSidebarTitle": "Recent posts",
+      "blogPosts": [],
+      "blogListPaginated": [],
+      "blogTags": {},
+      "blogTagsListPath": "/blog/tags",
+      "blogTagsPaginated": []
+    }
+  },
+  "docusaurus-plugin-content-pages": {
+    "default": [
+      {
+        "type": "jsx",
+        "permalink": "/",
+        "source": "@site/src/pages/index.js"
+      }
+    ]
+  },
+  "docusaurus-plugin-debug": {},
+  "docusaurus-theme-classic": {},
+  "docusaurus-bootstrap-plugin": {},
+  "docusaurus-mdx-fallback-plugin": {}
+}

@@ -1,0 +1,30 @@
+{
+  "unversionedId": "module4/chapter8",
+  "id": "module4/chapter8",
+  "title": "NVIDIA Isaac Sim Introduction",
+  "description": "\\n\\n# Chapter 8\\n\\n---",
+  "source": "@site/docs/module4/chapter8.mdx",
+  "sourceDirName": "module4",
+  "slug": "/module4/chapter8",
+  "permalink": "/docs/module4/chapter8",
+  "draft": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module4/chapter8.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 8,
+  "frontMatter": {
+    "id": "chapter8",
+    "title": "NVIDIA Isaac Sim Introduction",
+    "sidebar_label": "Chapter 8",
+    "sidebar_position": 8
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Module 4 Overview",
+    "permalink": "/docs/module4/"
+  },
+  "next": {
+    "title": "Chapter 9",
+    "permalink": "/docs/module4/chapter9"
+  }
+}

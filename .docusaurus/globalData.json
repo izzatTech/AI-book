@@ -1,0 +1,118 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/docs",
+          "mainDocId": "module1/module1-overview",
+          "docs": [
+            {
+              "id": "module1/chapter1",
+              "path": "/docs/module1/chapter1",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module1/chapter2",
+              "path": "/docs/module1/chapter2",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module1/module1-overview",
+              "path": "/docs/module1/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module2/chapter3",
+              "path": "/docs/module2/chapter3",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module2/chapter4",
+              "path": "/docs/module2/chapter4",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module2/chapter5",
+              "path": "/docs/module2/chapter5",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module2/module2-overview",
+              "path": "/docs/module2/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module3/chapter6",
+              "path": "/docs/module3/chapter6",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module3/chapter7",
+              "path": "/docs/module3/chapter7",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module3/module3-overview",
+              "path": "/docs/module3/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module4/chapter10",
+              "path": "/docs/module4/chapter10",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module4/chapter8",
+              "path": "/docs/module4/chapter8",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module4/chapter9",
+              "path": "/docs/module4/chapter9",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module4/module4-overview",
+              "path": "/docs/module4/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module5/chapter11",
+              "path": "/docs/module5/chapter11",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module5/chapter12",
+              "path": "/docs/module5/chapter12",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module5/chapter13",
+              "path": "/docs/module5/chapter13",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module5/module5-overview",
+              "path": "/docs/module5/",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/docs/module1/",
+                "label": "module1/module1-overview"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

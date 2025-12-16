@@ -1,0 +1,30 @@
+{
+  "unversionedId": "module3/chapter7",
+  "id": "module3/chapter7",
+  "title": "Unity for High-Fidelity Robot Visualization",
+  "description": "\\n\\n# Chapter 7\\n\\n---",
+  "source": "@site/docs/module3/chapter7.mdx",
+  "sourceDirName": "module3",
+  "slug": "/module3/chapter7",
+  "permalink": "/docs/module3/chapter7",
+  "draft": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module3/chapter7.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 7,
+  "frontMatter": {
+    "id": "chapter7",
+    "title": "Unity for High-Fidelity Robot Visualization",
+    "sidebar_label": "Chapter 7",
+    "sidebar_position": 7
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 6",
+    "permalink": "/docs/module3/chapter6"
+  },
+  "next": {
+    "title": "Module 4 Overview",
+    "permalink": "/docs/module4/"
+  }
+}

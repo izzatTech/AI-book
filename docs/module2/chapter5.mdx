@@ -1,0 +1,369 @@
+---
+id: chapter5
+title: Robot Description with URDF
+sidebar_label: Chapter 5
+sidebar_position: 5
+---\n\n# Chapter 5\n\n---
+id: chapter5
+title: Robot Description with URDF
+sidebar_label: Chapter 5
+sidebar_position: 5
+---
+
+## Learning Objectives
+
+-   Understand the purpose and structure of the Unified Robot Description Format (URDF).
+-   Learn to define robot kinematics using `<link>` and `<joint>` elements.
+-   Familiarize with the different types of joints in URDF (revolute, continuous, prismatic, fixed).
+-   Learn how to visualize URDF models in ROS 2.
+-   Understand the limitations of URDF and when to consider other formats (e.g., SDF).
+
+## Introduction
+
+In the journey of building a Physical AI, we've explored the software architecture of ROS 2 and learned how to create functional nodes that communicate. Before we can command a robot to move, perform tasks, or interact with its environment, we need a precise way to describe its physical characteristics. How many links does it have? Where are its joints? How do its parts connect? The **Unified Robot Description Format (URDF)** provides an XML-based standard for answering these questions.
+
+URDF is a critical component in the ROS ecosystem, allowing you to model the kinematic and dynamic properties of your robot. This descriptive file is used by various ROS packages for visualization, simulation, motion planning, and control. This chapter will guide you through the essentials of URDF: defining links and joints, understanding their attributes, and visualizing your robot in a 3D environment. While URDF has its limitations, mastering it is a fundamental step toward bringing your robot designs to life in both simulation and the real world.
+
+## Core Concepts
+
+### 1. What is URDF?
+
+-   **Definition**: URDF (Unified Robot Description Format) is an XML format for describing all elements of a robot. It represents the kinematic and dynamic properties of a robot, its visual appearance, and collision properties.
+-   **Purpose**: To provide a standardized, human-readable way to describe a robot's physical structure for use by various ROS tools and libraries.
+-   **Key Idea**: A robot is composed of a set of rigid bodies called **links**, connected by joints.
+
+### 2. URDF Structure: Links and Joints
+
+A URDF file fundamentally consists of `<link>` and `<joint>` elements, nested within a root `<robot>` tag.
+
+#### 2.1 `<link>` Element
+
+-   **Definition**: Represents a rigid body segment of the robot. Links have properties like mass, inertia, visual appearance, and collision geometry.
+-   **Attributes**:
+    -   `name`: Unique identifier for the link.
+-   **Child Elements**:
+    -   `<visual>`: Defines the graphical properties of the link (geometry, color, texture). Used for visualization.
+    -   `<collision>`: Defines the physical properties of the link for collision detection (geometry).
+    -   `<inertial>`: Defines the mass and inertia tensor of the link. Used for dynamics.
+
+#### 2.2 `<joint>` Element
+
+-   **Definition**: Represents the connection between two links, defining how one link moves relative to another.
+-   **Attributes**:
+    -   `name`: Unique identifier for the joint.
+    -   `type`: Specifies the type of joint (e.g., `revolute`, `continuous`, `prismatic`, `fixed`, `floating`, `planar`).
+-   **Child Elements**:
+    -   `<parent link="link_name"/>`: Specifies the name of the parent link.
+    -   `<child link="link_name"/>`: Specifies the name of the child link.
+    -   `<origin xyz="x y z" rpy="roll pitch yaw"/>`: Defines the transform from the parent link's origin to the child link's origin. `xyz` specifies translation, `rpy` (roll, pitch, yaw) specifies rotation.
+    -   `<axis xyz="x y z"/>`: Specifies the axis of rotation for revolute/continuous joints or the axis of translation for prismatic joints.
+    -   `<limit lower="val" upper="val" effort="val" velocity="val"/>`: Defines the joint's physical limits (for revolute/prismatic joints).
+
+### 3. Joint Types
+
+-   **`revolute`**: A motorized joint that rotates about a single axis, with a limited range of motion (specified by `lower` and `upper` limits). (e.g., elbow, knee).
+-   **`continuous`**: Similar to `revolute` but with an unlimited range of motion. (e.g., wheel).
+-   **`prismatic`**: A motorized joint that translates along a single axis, with a limited range of motion. (e.g., linear actuator).
+-   **`fixed`**: A non-motorized joint that rigidly connects two links. No motion occurs between parent and child. (e.g., connecting a camera to a robot's body).
+-   **`floating`**: Allows all 6 degrees of freedom between parent and child (x, y, z, roll, pitch, yaw). Typically used for a robot's base link to represent its position in the world.
+-   **`planar`**: Allows motion in a plane (x, y, and yaw).
+
+### 4. Example: A Simple 2-Link Arm
+
+Let's describe a simple arm with two links and two revolute joints.
+
+**`my_arm.urdf`**
+```xml
+<?xml version="1.0"?>
+<robot name="simple_arm">
+  <!-- BASE LINK -->
+  <link name="base_link">
+    <visual>
+      <geometry><box size="0.1 0.1 0.1"/></geometry>
+      <material name="blue"><color rgba="0 0 1 1"/></material>
+    </visual>
+    <collision><geometry><box size="0.1 0.1 0.1"/></geometry></collision>
+    <inertial>
+      <mass value="0.1"/>
+      <inertia ixx="0.001" ixy="0.0" ixz="0.0" iyy="0.001" iyz="0.0" izz="0.001"/>
+    </inertial>
+  </link>
+
+  <!-- JOINT 1: Connects base_link to link1 -->
+  <joint name="joint1" type="revolute">
+    <parent link="base_link"/>
+    <child link="link1"/>
+    <origin xyz="0 0 0.05" rpy="0 0 0"/> <!-- Offset from base_link to link1 -->
+    <axis xyz="0 0 1"/> <!-- Rotates around Z-axis -->
+    <limit lower="-1.57" upper="1.57" effort="100" velocity="1.0"/>
+  </joint>
+
+  <!-- LINK 1 -->
+  <link name="link1">
+    <visual>
+      <geometry><cylinder radius="0.02" length="0.2"/></geometry>
+      <material name="red"><color rgba="1 0 0 1"/></material>
+    </visual>
+    <collision><geometry><cylinder radius="0.02" length="0.2"/></geometry></collision>
+    <inertial>
+      <mass value="0.1"/>
+      <inertia ixx="0.001" ixy="0.0" ixz="0.0" iyy="0.001" iyz="0.0" izz="0.001"/>
+    </inertial>
+  </link>
+
+  <!-- JOINT 2: Connects link1 to link2 -->
+  <joint name="joint2" type="revolute">
+    <parent link="link1"/>
+    <child link="link2"/>
+    <origin xyz="0 0 0.1" rpy="0 0 0"/> <!-- Offset from link1 to link2 -->
+    <axis xyz="0 0 1"/> <!-- Rotates around Z-axis -->
+    <limit lower="-1.57" upper="1.57" effort="100" velocity="1.0"/>
+  </joint>
+
+  <!-- LINK 2 -->
+  <link name="link2">
+    <visual>
+      <geometry><sphere radius="0.03"/></geometry>
+      <material name="green"><color rgba="0 1 0 1"/></material>
+    </visual>
+    <collision><geometry><sphere radius="0.03"/></geometry></collision>
+    <inertial>
+      <mass value="0.1"/>
+      <inertia ixx="0.001" ixy="0.0" ixz="0.0" iyy="0.001" iyz="0.0" izz="0.001"/>
+    </inertial>
+  </link>
+</robot>
+```
+
+### 5. Visualizing URDF Models in ROS 2
+
+ROS 2 provides tools to easily visualize your URDF models.
+
+1.  **Install `joint_state_publisher_gui`**:
+    ```bash
+    sudo apt update
+    sudo apt install ros-humble-joint-state-publisher-gui ros-humble-rviz2
+    ```
+2.  **Launch visualization**:
+    ```bash
+    ros2 launch urdf_tutorial display.launch.py model:=path/to/your/my_arm.urdf
+    ```
+    This command will open `RViz2` and a GUI slider. You can use the sliders to manipulate the joint angles and see your robot model move in 3D.
+
+### 6. Limitations of URDF
+
+While powerful for describing robot kinematics, URDF has limitations:
+
+-   **Single robot description**: Cannot describe multiple robots in an environment or handle complex environmental elements.
+-   **Tree structure**: Must be a single tree structure (one root link), no loops (e.g., a hand grasping an object forming a loop).
+-   **Static**: Describes a robot at a single point in time, not dynamic changes (e.g., objects being picked up).
+
+For more complex scenarios involving multiple robots, dynamic environments, and more detailed physics, the **Simulation Description Format (SDF)** is often preferred, especially in simulation environments like Gazebo. We will explore SDF in Chapter 6.
+
+## Summary and Key Takeaways
+
+-   **URDF** is an XML format for describing a robot's physical structure, kinematics, dynamics, visual appearance, and collision properties.
+-   Robots are defined as **links** (rigid bodies) connected by **joints**.
+-   Common joint types include `revolute` (limited rotation), `continuous` (unlimited rotation), `prismatic` (linear translation), and `fixed` (no movement).
+-   The `<origin>` tag defines the pose of child links relative to parent links.
+-   URDF models can be visualized using ROS 2 tools like `RViz2` and `joint_state_publisher_gui`.
+-   URDF is limited to a single robot, tree-like structures, and static descriptions; **SDF** is used for more complex simulation scenarios.
+
+---
+
+## Hands-on Lab Exercise: Building and Visualizing a Custom URDF Robot
+
+**Objective**: To create a custom URDF file for a simple mobile robot and visualize it in RViz2.
+
+**Prerequisites**: ROS 2 Humble installed, `joint_state_publisher_gui` and `rviz2` installed.
+
+**Instructions**:
+
+1.  **Create a ROS 2 package for your URDF**:
+    ```bash
+    cd ~/ros2_ws/src
+    ros2 pkg create my_robot_description --build-type ament_python
+    ```
+2.  **Create a `urdf` directory inside your package**:
+    ```bash
+    mkdir -p my_robot_description/urdf
+    ```
+3.  **Create `my_mobile_robot.urdf`**:
+    Inside `my_robot_description/urdf/`, create a file named `my_mobile_robot.urdf` with the following content. This describes a simple wheeled robot with a base and two wheels.
+
+    ```xml
+    <?xml version="1.0"?>
+    <robot name="my_mobile_robot">
+      <!-- BASE LINK -->
+      <link name="base_link">
+        <visual>
+          <geometry><box size="0.2 0.15 0.05"/></geometry>
+          <material name="grey"><color rgba="0.7 0.7 0.7 1"/></material>
+        </visual>
+        <collision><geometry><box size="0.2 0.15 0.05"/></geometry></collision>
+        <inertial>
+          <mass value="0.5"/>
+          <inertia ixx="0.001" ixy="0.0" ixz="0.0" iyy="0.001" iyz="0.0" izz="0.001"/>
+        </inertial>
+      </link>
+
+      <!-- LEFT WHEEL JOINT -->
+      <joint name="left_wheel_joint" type="continuous">
+        <parent link="base_link"/>
+        <child link="left_wheel_link"/>
+        <origin xyz="0 0.08 -0.025" rpy="1.5708 0 0"/> <!-- Half pi rotation to align wheel -->
+        <axis xyz="0 0 1"/>
+      </joint>
+
+      <!-- LEFT WHEEL LINK -->
+      <link name="left_wheel_link">
+        <visual>
+          <geometry><cylinder radius="0.04" length="0.02"/></geometry>
+          <material name="black"><color rgba="0 0 0 1"/></material>
+        </visual>
+        <collision><geometry><cylinder radius="0.04" length="0.02"/></geometry></collision>
+        <inertial>
+          <mass value="0.05"/>
+          <inertia ixx="0.0001" ixy="0.0" ixz="0.0" iyy="0.0001" iyz="0.0" izz="0.0001"/>
+        </inertial>
+      </link>
+
+      <!-- RIGHT WHEEL JOINT -->
+      <joint name="right_wheel_joint" type="continuous">
+        <parent link="base_link"/>
+        <child link="right_wheel_link"/>
+        <origin xyz="0 -0.08 -0.025" rpy="1.5708 0 0"/> <!-- Half pi rotation to align wheel -->
+        <axis xyz="0 0 1"/>
+      </joint>
+
+      <!-- RIGHT WHEEL LINK -->
+      <link name="right_wheel_link">
+        <visual>
+          <geometry><cylinder radius="0.04" length="0.02"/></geometry>
+          <material name="black"/>
+        </visual>
+        <collision><geometry><cylinder radius="0.04" length="0.02"/></geometry></collision>
+        <inertial>
+          <mass value="0.05"/>
+          <inertia ixx="0.0001" ixy="0.0" ixz="0.0" iyy="0.0001" iyz="0.0" izz="0.0001"/>
+        </inertial>
+      </link>
+    </robot>
+    ```
+
+4.  **Create a launch file for visualization**:
+    Inside `my_robot_description/launch/`, create `display.launch.py` with the following content:
+    ```python
+    import os
+    from ament_index_python.packages import get_package_share_directory
+    from launch import LaunchDescription
+    from launch_ros.actions import Node
+
+    def generate_launch_description():
+        # Get the path to your URDF file
+        urdf_file_name = 'my_mobile_robot.urdf'
+        urdf_path = os.path.join(
+            get_package_share_directory('my_robot_description'),
+            'urdf',
+            urdf_file_name)
+
+        # RVIZ2 node
+        rviz_node = Node(
+            package='rviz2',
+            executable='rviz2',
+            name='rviz2',
+            output='screen',
+            arguments=['-d', os.path.join(get_package_share_directory('urdf_tutorial'), 'rviz', 'urdf.rviz')],
+        )
+
+        # Robot state publisher node
+        robot_state_publisher_node = Node(
+            package='robot_state_publisher',
+            executable='robot_state_publisher',
+            name='robot_state_publisher',
+            output='screen',
+            parameters=[{'robot_description': open(urdf_path).read()}],
+        )
+
+        # Joint state publisher GUI node
+        joint_state_publisher_gui_node = Node(
+            package='joint_state_publisher_gui',
+            executable='joint_state_publisher_gui',
+            name='joint_state_publisher_gui',
+            output='screen',
+        )
+
+        return LaunchDescription([
+            robot_state_publisher_node,
+            joint_state_publisher_gui_node,
+            rviz_node
+        ])
+    ```
+5.  **Build your workspace**:
+    Navigate to your workspace root (`~/ros2_ws`) and run:
+    ```bash
+    colcon build
+    ```
+6.  **Source the setup file**:
+    ```bash
+    source install/setup.bash # or install/setup.ps1 for PowerShell
+    ```
+7.  **Launch visualization**:
+    ```bash
+    ros2 launch my_robot_description display.launch.py
+    ```
+    This should open RViz2 with your robot and a GUI for controlling its wheels (though continuous joints won't have limits in the GUI, you can see the model).
+8.  **Reflection**: What are the key differences between how you describe the `base_link` and the `wheel_link`? Why did we use a `continuous` joint type for the wheels? (100-150 words)
+
+---
+
+## Quiz (Multiple Choice)
+
+1.  Which XML tag in URDF defines a rigid body segment of a robot?
+    a) `<joint>`.
+    b) `<link>`.
+    c) `<robot>`.
+    d) `<origin>`.
+
+2.  The `<origin>` tag in a URDF joint specifies:
+    a) The joint's type.
+    b) The mass of the child link.
+    c) The transform from the parent link's origin to the child link's origin.
+    d) The joint's axis of rotation.
+
+3.  Which joint type allows unlimited rotation about a single axis?
+    a) `revolute`.
+    b) `prismatic`.
+    c) `fixed`.
+    d) `continuous`.
+
+4.  Which ROS 2 tool is commonly used to visualize URDF models?
+    a) `ros2 topic echo`.
+    b) `rviz2`.
+    c) `colcon`.
+    d) `turtlesim`.
+
+5.  What is a primary limitation of URDF for complex simulation environments?
+    a) It cannot describe visual properties.
+    b) It supports only one type of joint.
+    c) It is limited to a single robot and a tree-like kinematic structure.
+    d) It is not compatible with ROS 2.
+
+---
+
+## Discussion Prompts
+
+1.  Discuss a scenario where you would choose to use a `fixed` joint type versus a `revolute` joint type in a robot arm. What are the implications of each choice for robot control and behavior?
+2.  How would you modify the URDF for a mobile robot to include a camera sensor mounted on its top? What new `link` and `joint` elements would be necessary, and what types would they be?
+3.  Compare URDF and SDF. In what specific use cases would SDF be a more appropriate choice than URDF for describing a robot or a simulation environment?
+
+---
+
+## Further Resources
+
+1.  **ROS 2 Documentation (URDF Overview)**: Official documentation for URDF. [Link: `https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html#create-the-urdf`]
+2.  **URDF Tutorials on ROS Wiki**: A classic resource for learning URDF in detail. [Link: `http://wiki.ros.org/urdf/Tutorials`]
+3.  **ROS 2 Documentation (RViz2)**: Learn how to use RViz2 for visualization. [Link: `https://docs.ros.org/en/humble/Tutorials/RViz-and-Plotting-Tools/RViz-Getting-Started.html`]
+4.  **SolidWorks to URDF Exporter**: Tools that can help convert CAD models into URDF. [Link: (Search for "SolidWorks URDF exporter")]
+5.  **Simulation Description Format (SDF) Documentation**: Explore the alternative description format. [Link: `http://sdformat.org/`]
+

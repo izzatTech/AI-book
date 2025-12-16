@@ -1,0 +1,30 @@
+{
+  "unversionedId": "module4/module4-overview",
+  "id": "module4/module4-overview",
+  "title": "Module 4: NVIDIA Isaac Platform Overview",
+  "description": "This page provides an overview of the module and its architecture.",
+  "source": "@site/docs/module4/index.mdx",
+  "sourceDirName": "module4",
+  "slug": "/module4/",
+  "permalink": "/docs/module4/",
+  "draft": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module4/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "id": "module4-overview",
+    "title": "Module 4: NVIDIA Isaac Platform Overview",
+    "sidebar_label": "Module 4 Overview",
+    "sidebar_position": 0
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 7",
+    "permalink": "/docs/module3/chapter7"
+  },
+  "next": {
+    "title": "Chapter 8",
+    "permalink": "/docs/module4/chapter8"
+  }
+}

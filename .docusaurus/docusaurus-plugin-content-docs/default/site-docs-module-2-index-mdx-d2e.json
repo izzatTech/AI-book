@@ -1,0 +1,30 @@
+{
+  "unversionedId": "module2/module2-overview",
+  "id": "module2/module2-overview",
+  "title": "Module 2: ROS 2 Fundamentals Overview",
+  "description": "This page provides an overview of the module and its architecture.",
+  "source": "@site/docs/module2/index.mdx",
+  "sourceDirName": "module2",
+  "slug": "/module2/",
+  "permalink": "/docs/module2/",
+  "draft": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module2/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "id": "module2-overview",
+    "title": "Module 2: ROS 2 Fundamentals Overview",
+    "sidebar_label": "Module 2 Overview",
+    "sidebar_position": 0
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 2",
+    "permalink": "/docs/module1/chapter2"
+  },
+  "next": {
+    "title": "Chapter 3",
+    "permalink": "/docs/module2/chapter3"
+  }
+}

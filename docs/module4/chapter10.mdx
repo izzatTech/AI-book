@@ -1,0 +1,202 @@
+---
+id: chapter10
+title: Nav2 - Path Planning for Humanoids
+sidebar_label: Chapter 10
+sidebar_position: 10
+---\n\n# Chapter 10\n\n---
+id: chapter10
+title: Nav2 - Path Planning for Humanoids
+sidebar_label: Chapter 10
+sidebar_position: 10
+---
+
+## Learning Objectives
+
+-   Understand the purpose of a navigation stack in robotics.
+-   Familiarize with the Nav2 project and its core components (e.g., BT Navigator, Planners, Controllers).
+-   Learn the difference between global and local path planning.
+-   Explore how to configure and launch Nav2 for a wheeled robot.
+-   Discuss the unique challenges of applying Nav2 to humanoid robots.
+
+## Introduction
+
+So far in our journey, we have given our robot a physical description (URDF), a software foundation (ROS 2), and a way to perceive its world (Isaac ROS). The next logical step is to enable it to move purposefully from one point to another. This is the domain of **navigation**. While it may seem simple, robust autonomous navigation involves a complex interplay of localization, path planning, and obstacle avoidance.
+
+**Nav2** is the official navigation stack in ROS 2, a powerful and highly configurable suite of packages that provides a complete solution for autonomous mobile robot navigation. It takes sensor data, a map, and a goal pose as input, and outputs velocity commands to move the robot safely to its destination. This chapter will introduce you to the architecture of Nav2, differentiate between global and local planning, and walk through the process of setting it up for a basic mobile robot. We will also discuss the significant challenges and considerations when adapting a navigation stack designed for wheeled robots to the complex dynamics of a bipedal humanoid.
+
+## Core Concepts
+
+### 1. The Role of a Navigation Stack
+
+A navigation stack is a collection of software components that work together to enable a robot to navigate autonomously. Its primary responsibilities are:
+-   **Localization**: Determining the robot's current position and orientation within a map (e.g., using AMCL - Adaptive Monte Carlo Localization).
+-   **Path Planning**: Finding a valid path from the robot's current location to a desired goal.
+-   **Obstacle Avoidance**: Reacting to unforeseen obstacles in the robot's path.
+-   **Motion Control**: Generating velocity commands to follow the planned path.
+
+### 2. Nav2 Architecture
+
+Nav2 is a complete redesign of the original ROS Navigation Stack, built to be more modular, flexible, and suitable for a wider range of robots. Its core components are managed through a **Behavior Tree**.
+
+**Mermaid Diagram: Nav2 High-Level Architecture**
+```mermaid
+graph TD
+    A[User/Application] -- Sends Goal --> B(BT Navigator)
+    B -- Controls --> C{Behavior Tree}
+    C -- Uses --> D[Global Planner]
+    C -- Uses --> E[Local Planner/Controller]
+    C -- Uses --> F[Recovery Behaviors]
+    D -- Computes Global Path on --> G[Costmap (Global)]
+    E -- Computes Local Commands on --> H[Costmap (Local)]
+    H -- Updates from --> I[Sensor Data]
+    G -- Updates from --> I
+    E -- Sends Velocity Commands --> J[Robot Base]
+```
+
+-   **BT Navigator**: The top-level server that orchestrates the navigation process using a behavior tree.
+-   **Behavior Tree (BT)**: A flexible and powerful way to define complex robot behaviors. Nav2 uses it to switch between planning, controlling, and recovery behaviors (e.g., if the robot gets stuck).
+-   **Planners (Global Planners)**: Responsible for finding a long-range path from the robot's start to its goal, typically on a static map. (e.g., `NavFn`, `Smac Planner`).
+-   **Controllers (Local Planners)**: Responsible for generating velocity commands to follow the global plan over a short distance, while avoiding immediate obstacles. (e.g., `DWB`, `TEB`, `MPPI`).
+-   **Costmaps**: 2D or 3D grid representations of the environment where each cell has a value representing its "cost" to traverse.
+    -   **Global Costmap**: Used by the global planner, typically large and based on a static map.
+    -   **Local Costmap**: A smaller, rolling window around the robot used by the local planner, updated in real-time with sensor data.
+-   **Recovery Behaviors**: Actions the robot can take if it gets stuck, such as clearing the costmap, rotating, or backing up.
+
+### 3. Global vs. Local Planning
+
+-   **Global Planning**:
+    -   **Goal**: Find an optimal path from start to goal across the entire known map.
+    -   **Algorithm Examples**: A*, Dijkstra.
+    -   **Characteristics**: Computationally intensive, performed once or infrequently, does not consider dynamic obstacles.
+-   **Local Planning**:
+    -   **Goal**: Generate feasible velocity commands for the immediate future to follow the global plan and avoid obstacles.
+    -   **Algorithm Examples**: Dynamic Window Approach (DWA), Timed Elastic Band (TEB).
+    -   **Characteristics**: Fast, runs continuously, highly reactive to sensor data.
+
+### 4. Configuring and Launching Nav2
+
+Setting up Nav2 involves several steps:
+1.  **Installation**: Install the Nav2 packages (`ros-humble-nav2-bringup`).
+2.  **Configuration**: Create a YAML file (`nav2_params.yaml`) to configure all the Nav2 components (planners, controllers, costmaps, recovery behaviors, etc.). This is the most complex step.
+3.  **Map**: Provide a map of the environment, typically created using a SLAM algorithm.
+4.  **Launch File**: Create a launch file that:
+    -   Launches the map server to provide the map.
+    -   Launches the AMCL node for localization.
+    -   Launches all the Nav2 servers (BT Navigator, planner, controller, etc.) with your custom configuration file.
+
+**Example Launch File Snippet (`nav2_bringup_launch.py`):**
+```python
+# ... (imports)
+def generate_launch_description():
+    # ... (paths to map and params)
+    return LaunchDescription([
+        # ...
+        IncludeLaunchDescription(
+            PythonLaunchDescriptionSource(os.path.join(nav2_launch_dir, 'bringup_launch.py')),
+            launch_arguments={
+                'map': map_dir,
+                'use_sim_time': use_sim_time,
+                'params_file': params_file}.items(),
+        )
+    ])
+```
+
+### 5. Challenges for Humanoid Navigation
+
+Nav2 is primarily designed for robots with differential drive or omni-directional bases. Applying it to humanoids presents significant challenges:
+
+-   **High-Dimensional State Space**: A humanoid's state includes many more joints and is far more complex than a wheeled robot's (x, y, theta).
+-   **Dynamics and Stability**: Humanoid locomotion involves complex dynamics and balance control. Simple velocity commands (`cmd_vel`) are insufficient. The output of a planner needs to be translated into stable foot placements and joint trajectories.
+-   **3D Environment**: Humanoids can navigate stairs, uneven terrain, and cluttered 3D spaces. Traditional 2D costmaps are not enough. 3D costmaps or other representations are needed.
+-   **Local Planning**: The local planner must be aware of the humanoid's gait, leg motion, and stability constraints, not just its footprint.
+
+To use Nav2 with a humanoid, you typically need a **custom controller/local planner** that takes the global path from Nav2 as a guideline and translates it into a series of stable footsteps for the humanoid's walking pattern generator.
+
+## Summary and Key Takeaways
+
+-   **Nav2** is the standard ROS 2 navigation stack, providing a complete solution for autonomous navigation.
+-   It uses a **Behavior Tree** to orchestrate its core components: global planners, local planners (controllers), and recovery behaviors.
+-   **Global planning** finds a path across a known map, while **local planning** generates immediate velocity commands to follow the path and avoid obstacles.
+-   **Costmaps** are grid-based representations of the environment's traversability.
+-   Configuring Nav2 is done through a YAML parameters file and a launch file.
+-   Applying Nav2 to **humanoid robots** is challenging and requires custom controllers to translate high-level plans into stable, dynamic motion.
+
+---
+
+## Hands-on Lab Exercise: Running Nav2 in Simulation
+
+**Objective**: To launch Nav2 and command a simulated robot to navigate to a goal.
+
+**Prerequisites**: ROS 2 Humble installed, `nav2_bringup` and `turtlebot3_gazebo` packages installed.
+
+**Instructions**:
+1.  **Source your ROS 2 environment**.
+2.  **Launch the TurtleBot3 Gazebo simulation with Nav2**:
+    The `turtlebot3_gazebo` package provides a convenient launch file that starts Gazebo, spawns a TurtleBot3, and brings up the entire Nav2 stack.
+    ```bash
+    ros2 launch nav2_bringup tb3_simulation_launch.py
+    ```
+    This will open both Gazebo and RViz2.
+3.  **Initialize the Robot's Pose**:
+    In RViz2, you will see the robot and the map. The robot's initial pose estimate may be incorrect.
+    -   Click the "2D Pose Estimate" button in the RViz2 toolbar.
+    -   Click and drag on the map at the robot's approximate location in the Gazebo world to set its initial position and orientation.
+4.  **Set a Navigation Goal**:
+    -   Click the "Nav2 Goal" button in the RViz2 toolbar.
+    -   Click and drag on the map to set a destination goal for the robot.
+5.  **Observe**:
+    -   Watch the robot in both RViz2 and Gazebo as it plans a path (a green line in RViz2) and navigates to the goal, avoiding obstacles.
+6.  **Reflection**: What is the difference between the green global plan and the robot's actual path? What happens if you place an obstacle in the robot's path in Gazebo? (100-150 words)
+
+---
+
+## Quiz (Multiple Choice)
+
+1.  What is the primary role of Nav2 in a robotics system?
+    a) To provide a 3D visualization of the robot.
+    b) To enable autonomous navigation by handling localization, planning, and control.
+    c) To simulate robot physics.
+    d) To define the robot's physical structure.
+
+2.  In Nav2, what is the difference between a global planner and a local planner?
+    a) The global planner runs on a server, while the local planner runs on the robot.
+    b) The global planner finds a long-range path on a static map, while the local planner generates immediate commands to follow the path and avoid obstacles.
+    c) The global planner is for outdoor navigation, and the local planner is for indoor navigation.
+    d) There is no difference; they are interchangeable.
+
+3.  What is a costmap in the context of Nav2?
+    a) A file listing the prices of robot components.
+    b) A 2D or 3D grid where each cell represents the "cost" or difficulty of traversing that area.
+    c) A list of computational costs for planning algorithms.
+    d) The robot's power consumption map.
+
+4.  How does Nav2 manage the execution of its different components (planning, controlling, recovery)?
+    a) Using a simple `if-else` structure.
+    b) Using a Behavior Tree.
+    c) Using a linear script.
+    d) Using a neural network.
+
+5.  Why is applying Nav2 directly to a humanoid robot challenging?
+    a) Humanoids are too slow for Nav2.
+    b) Nav2 does not support ROS 2.
+    c) Humanoid dynamics, stability, and high-dimensional state are not handled by Nav2's default controllers, which are designed for wheeled robots.
+    d) Humanoids do not use sensors.
+
+---
+
+## Discussion Prompts
+
+1.  Discuss the role of recovery behaviors in Nav2. What are some common situations where a robot might get stuck, and what recovery actions would be appropriate?
+2.  The Nav2 stack is highly configurable. What are the pros and cons of having so many tunable parameters? How might a developer approach the task of tuning Nav2 for a new robot?
+3.  Imagine designing a navigation system for a humanoid in a cluttered, dynamic environment like a busy office. What components would you need beyond what Nav2 offers by default to handle challenges like opening doors, stepping over cables, and avoiding moving people?
+
+---
+
+## Further Resources
+
+1.  **Nav2 Documentation**: The official documentation is the most comprehensive resource for Nav2. [Link: `https://navigation.ros.org/`]
+2.  **ROS 2 Navigation Tuning Guide**: A practical guide on how to tune the various parameters in Nav2. [Link: `https://navigation.ros.org/tuning/index.html`]
+3.  **Behavior Trees for AI in Games and Robotics**: A primer on the concepts behind Behavior Trees. (Search for articles and GDC talks on this topic).
+4.  **"Navigation for Wheeled Robots" (ROS 2 Tutorial)**: The official Nav2 hands-on tutorial. [Link: (Find this on the official ROS 2 documentation website)]
+5.  **Papers on Humanoid Navigation**: Search academic databases (e.g., IEEE Xplore, Google Scholar) for research papers on humanoid path planning and locomotion to understand the state-of-the-art.
+

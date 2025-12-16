@@ -1,0 +1,30 @@
+{
+  "unversionedId": "module3/module3-overview",
+  "id": "module3/module3-overview",
+  "title": "Module 3: Robot Simulation Overview",
+  "description": "This page provides an overview of the module and its architecture.",
+  "source": "@site/docs/module3/index.mdx",
+  "sourceDirName": "module3",
+  "slug": "/module3/",
+  "permalink": "/docs/module3/",
+  "draft": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module3/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "id": "module3-overview",
+    "title": "Module 3: Robot Simulation Overview",
+    "sidebar_label": "Module 3 Overview",
+    "sidebar_position": 0
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 5",
+    "permalink": "/docs/module2/chapter5"
+  },
+  "next": {
+    "title": "Chapter 6",
+    "permalink": "/docs/module3/chapter6"
+  }
+}

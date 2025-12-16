@@ -1,0 +1,26 @@
+{
+  "unversionedId": "module1/module1-overview",
+  "id": "module1/module1-overview",
+  "title": "Module 1: Introduction to Physical AI Overview",
+  "description": "This page provides an overview of the module and its architecture.",
+  "source": "@site/docs/module1/index.mdx",
+  "sourceDirName": "module1",
+  "slug": "/module1/",
+  "permalink": "/docs/module1/",
+  "draft": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module1/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "id": "module1-overview",
+    "title": "Module 1: Introduction to Physical AI Overview",
+    "sidebar_label": "Module 1 Overview",
+    "sidebar_position": 0
+  },
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "Chapter 1",
+    "permalink": "/docs/module1/chapter1"
+  }
+}
