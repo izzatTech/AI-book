@@ -8,7 +8,7 @@ const darkCodeTheme = require('prism-react-renderer/themes/dracula');
 const config = {
   title: 'Physical AI & Humanoid Robotics',
   tagline: 'A Comprehensive Guide to Physical AI and Humanoid Robots',
-  url: 'https://your-docusaurus-test-site.com',
+  url: 'https://izzatTech.github.io',
   baseUrl: '/',
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
@@ -17,7 +17,7 @@ const config = {
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
   organizationName: 'izzatTech', // Usually your GitHub org/user name.
-  projectName: 'Physical AI & Humanoid Robotics', // Usually your repo name.
+  projectName: 'AI-book', // Usually your repo name.
 
   // Even if you don't use internalization, you can use this field to set useful
   // metadata like html lang. For example, if your site is Chinese, you may want
