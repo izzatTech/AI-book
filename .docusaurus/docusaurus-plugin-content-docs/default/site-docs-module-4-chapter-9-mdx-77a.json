@@ -6,7 +6,7 @@
   "source": "@site/docs/module4/chapter9.mdx",
   "sourceDirName": "module4",
   "slug": "/module4/chapter9",
-  "permalink": "/docs/module4/chapter9",
+  "permalink": "/AI-book/docs/module4/chapter9",
   "draft": false,
   "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module4/chapter9.mdx",
   "tags": [],
@@ -21,10 +21,10 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "Chapter 8",
-    "permalink": "/docs/module4/chapter8"
+    "permalink": "/AI-book/docs/module4/chapter8"
   },
   "next": {
     "title": "Chapter 10",
-    "permalink": "/docs/module4/chapter10"
+    "permalink": "/AI-book/docs/module4/chapter10"
   }
 }

@@ -9,7 +9,7 @@ const config = {
   title: 'Physical AI & Humanoid Robotics',
   tagline: 'A Comprehensive Guide to Physical AI and Humanoid Robots',
   url: 'https://izzatTech.github.io',
-  baseUrl: '/',
+  baseUrl: '/AI-book/',
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
   favicon: 'img/favicon.ico',

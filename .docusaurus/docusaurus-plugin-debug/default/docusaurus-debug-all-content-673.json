@@ -9,8 +9,8 @@
           "badge": false,
           "noIndex": false,
           "className": "docs-version-current",
-          "path": "/docs",
-          "tagsPath": "/docs/tags",
+          "path": "/AI-book/docs",
+          "tagsPath": "/AI-book/docs/tags",
           "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs",
           "editUrlLocalized": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/i18n/en/docusaurus-plugin-content-docs/current",
           "isLast": true,
@@ -27,7 +27,7 @@
               "source": "@site/docs/module1/chapter1.mdx",
               "sourceDirName": "module1",
               "slug": "/module1/chapter1",
-              "permalink": "/docs/module1/chapter1",
+              "permalink": "/AI-book/docs/module1/chapter1",
               "draft": false,
               "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module1/chapter1.mdx",
               "tags": [],
@@ -42,11 +42,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Module 1 Overview",
-                "permalink": "/docs/module1/"
+                "permalink": "/AI-book/docs/module1/"
               },
               "next": {
                 "title": "Chapter 2",
-                "permalink": "/docs/module1/chapter2"
+                "permalink": "/AI-book/docs/module1/chapter2"
               }
             },
             {
@@ -57,7 +57,7 @@
               "source": "@site/docs/module1/chapter2.mdx",
               "sourceDirName": "module1",
               "slug": "/module1/chapter2",
-              "permalink": "/docs/module1/chapter2",
+              "permalink": "/AI-book/docs/module1/chapter2",
               "draft": false,
               "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module1/chapter2.mdx",
               "tags": [],
@@ -72,11 +72,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Chapter 1",
-                "permalink": "/docs/module1/chapter1"
+                "permalink": "/AI-book/docs/module1/chapter1"
               },
               "next": {
                 "title": "Module 2 Overview",
-                "permalink": "/docs/module2/"
+                "permalink": "/AI-book/docs/module2/"
               }
             },
             {
@@ -87,7 +87,7 @@
               "source": "@site/docs/module1/index.mdx",
               "sourceDirName": "module1",
               "slug": "/module1/",
-              "permalink": "/docs/module1/",
+              "permalink": "/AI-book/docs/module1/",
               "draft": false,
               "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module1/index.mdx",
               "tags": [],
@@ -102,7 +102,7 @@
               "sidebar": "tutorialSidebar",
               "next": {
                 "title": "Chapter 1",
-                "permalink": "/docs/module1/chapter1"
+                "permalink": "/AI-book/docs/module1/chapter1"
               }
             },
             {
@@ -113,7 +113,7 @@
               "source": "@site/docs/module2/chapter3.mdx",
               "sourceDirName": "module2",
               "slug": "/module2/chapter3",
-              "permalink": "/docs/module2/chapter3",
+              "permalink": "/AI-book/docs/module2/chapter3",
               "draft": false,
               "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module2/chapter3.mdx",
               "tags": [],
@@ -128,11 +128,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Module 2 Overview",
-                "permalink": "/docs/module2/"
+                "permalink": "/AI-book/docs/module2/"
               },
               "next": {
                 "title": "Chapter 4",
-                "permalink": "/docs/module2/chapter4"
+                "permalink": "/AI-book/docs/module2/chapter4"
               }
             },
             {
@@ -143,7 +143,7 @@
               "source": "@site/docs/module2/chapter4.mdx",
               "sourceDirName": "module2",
               "slug": "/module2/chapter4",
-              "permalink": "/docs/module2/chapter4",
+              "permalink": "/AI-book/docs/module2/chapter4",
               "draft": false,
               "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module2/chapter4.mdx",
               "tags": [],
@@ -158,11 +158,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Chapter 3",
-                "permalink": "/docs/module2/chapter3"
+                "permalink": "/AI-book/docs/module2/chapter3"
               },
               "next": {
                 "title": "Chapter 5",
-                "permalink": "/docs/module2/chapter5"
+                "permalink": "/AI-book/docs/module2/chapter5"
               }
             },
             {
@@ -173,7 +173,7 @@
               "source": "@site/docs/module2/chapter5.mdx",
               "sourceDirName": "module2",
               "slug": "/module2/chapter5",
-              "permalink": "/docs/module2/chapter5",
+              "permalink": "/AI-book/docs/module2/chapter5",
               "draft": false,
               "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module2/chapter5.mdx",
               "tags": [],
@@ -188,11 +188,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Chapter 4",
-                "permalink": "/docs/module2/chapter4"
+                "permalink": "/AI-book/docs/module2/chapter4"
               },
               "next": {
                 "title": "Module 3 Overview",
-                "permalink": "/docs/module3/"
+                "permalink": "/AI-book/docs/module3/"
               }
             },
             {
@@ -203,7 +203,7 @@
               "source": "@site/docs/module2/index.mdx",
               "sourceDirName": "module2",
               "slug": "/module2/",
-              "permalink": "/docs/module2/",
+              "permalink": "/AI-book/docs/module2/",
               "draft": false,
               "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module2/index.mdx",
               "tags": [],
@@ -218,11 +218,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Chapter 2",
-                "permalink": "/docs/module1/chapter2"
+                "permalink": "/AI-book/docs/module1/chapter2"
               },
               "next": {
                 "title": "Chapter 3",
-                "permalink": "/docs/module2/chapter3"
+                "permalink": "/AI-book/docs/module2/chapter3"
               }
             },
             {
@@ -233,7 +233,7 @@
               "source": "@site/docs/module3/chapter6.mdx",
               "sourceDirName": "module3",
               "slug": "/module3/chapter6",
-              "permalink": "/docs/module3/chapter6",
+              "permalink": "/AI-book/docs/module3/chapter6",
               "draft": false,
               "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module3/chapter6.mdx",
               "tags": [],
@@ -248,11 +248,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Module 3 Overview",
-                "permalink": "/docs/module3/"
+                "permalink": "/AI-book/docs/module3/"
               },
               "next": {
                 "title": "Chapter 7",
-                "permalink": "/docs/module3/chapter7"
+                "permalink": "/AI-book/docs/module3/chapter7"
               }
             },
             {
@@ -263,7 +263,7 @@
               "source": "@site/docs/module3/chapter7.mdx",
               "sourceDirName": "module3",
               "slug": "/module3/chapter7",
-              "permalink": "/docs/module3/chapter7",
+              "permalink": "/AI-book/docs/module3/chapter7",
               "draft": false,
               "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module3/chapter7.mdx",
               "tags": [],
@@ -278,11 +278,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Chapter 6",
-                "permalink": "/docs/module3/chapter6"
+                "permalink": "/AI-book/docs/module3/chapter6"
               },
               "next": {
                 "title": "Module 4 Overview",
-                "permalink": "/docs/module4/"
+                "permalink": "/AI-book/docs/module4/"
               }
             },
             {
@@ -293,7 +293,7 @@
               "source": "@site/docs/module3/index.mdx",
               "sourceDirName": "module3",
               "slug": "/module3/",
-              "permalink": "/docs/module3/",
+              "permalink": "/AI-book/docs/module3/",
               "draft": false,
               "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module3/index.mdx",
               "tags": [],
@@ -308,11 +308,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Chapter 5",
-                "permalink": "/docs/module2/chapter5"
+                "permalink": "/AI-book/docs/module2/chapter5"
               },
               "next": {
                 "title": "Chapter 6",
-                "permalink": "/docs/module3/chapter6"
+                "permalink": "/AI-book/docs/module3/chapter6"
               }
             },
             {
@@ -323,7 +323,7 @@
               "source": "@site/docs/module4/chapter10.mdx",
               "sourceDirName": "module4",
               "slug": "/module4/chapter10",
-              "permalink": "/docs/module4/chapter10",
+              "permalink": "/AI-book/docs/module4/chapter10",
               "draft": false,
               "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module4/chapter10.mdx",
               "tags": [],
@@ -338,11 +338,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Chapter 9",
-                "permalink": "/docs/module4/chapter9"
+                "permalink": "/AI-book/docs/module4/chapter9"
               },
               "next": {
                 "title": "Module 5 Overview",
-                "permalink": "/docs/module5/"
+                "permalink": "/AI-book/docs/module5/"
               }
             },
             {
@@ -353,7 +353,7 @@
               "source": "@site/docs/module4/chapter8.mdx",
               "sourceDirName": "module4",
               "slug": "/module4/chapter8",
-              "permalink": "/docs/module4/chapter8",
+              "permalink": "/AI-book/docs/module4/chapter8",
               "draft": false,
               "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module4/chapter8.mdx",
               "tags": [],
@@ -368,11 +368,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Module 4 Overview",
-                "permalink": "/docs/module4/"
+                "permalink": "/AI-book/docs/module4/"
               },
               "next": {
                 "title": "Chapter 9",
-                "permalink": "/docs/module4/chapter9"
+                "permalink": "/AI-book/docs/module4/chapter9"
               }
             },
             {
@@ -383,7 +383,7 @@
               "source": "@site/docs/module4/chapter9.mdx",
               "sourceDirName": "module4",
               "slug": "/module4/chapter9",
-              "permalink": "/docs/module4/chapter9",
+              "permalink": "/AI-book/docs/module4/chapter9",
               "draft": false,
               "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module4/chapter9.mdx",
               "tags": [],
@@ -398,11 +398,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Chapter 8",
-                "permalink": "/docs/module4/chapter8"
+                "permalink": "/AI-book/docs/module4/chapter8"
               },
               "next": {
                 "title": "Chapter 10",
-                "permalink": "/docs/module4/chapter10"
+                "permalink": "/AI-book/docs/module4/chapter10"
               }
             },
             {
@@ -413,7 +413,7 @@
               "source": "@site/docs/module4/index.mdx",
               "sourceDirName": "module4",
               "slug": "/module4/",
-              "permalink": "/docs/module4/",
+              "permalink": "/AI-book/docs/module4/",
               "draft": false,
               "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module4/index.mdx",
               "tags": [],
@@ -428,11 +428,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Chapter 7",
-                "permalink": "/docs/module3/chapter7"
+                "permalink": "/AI-book/docs/module3/chapter7"
               },
               "next": {
                 "title": "Chapter 8",
-                "permalink": "/docs/module4/chapter8"
+                "permalink": "/AI-book/docs/module4/chapter8"
               }
             },
             {
@@ -443,7 +443,7 @@
               "source": "@site/docs/module5/chapter11.mdx",
               "sourceDirName": "module5",
               "slug": "/module5/chapter11",
-              "permalink": "/docs/module5/chapter11",
+              "permalink": "/AI-book/docs/module5/chapter11",
               "draft": false,
               "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module5/chapter11.mdx",
               "tags": [],
@@ -458,11 +458,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Module 5 Overview",
-                "permalink": "/docs/module5/"
+                "permalink": "/AI-book/docs/module5/"
               },
               "next": {
                 "title": "Chapter 12",
-                "permalink": "/docs/module5/chapter12"
+                "permalink": "/AI-book/docs/module5/chapter12"
               }
             },
             {
@@ -473,7 +473,7 @@
               "source": "@site/docs/module5/chapter12.mdx",
               "sourceDirName": "module5",
               "slug": "/module5/chapter12",
-              "permalink": "/docs/module5/chapter12",
+              "permalink": "/AI-book/docs/module5/chapter12",
               "draft": false,
               "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module5/chapter12.mdx",
               "tags": [],
@@ -488,11 +488,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Chapter 11",
-                "permalink": "/docs/module5/chapter11"
+                "permalink": "/AI-book/docs/module5/chapter11"
               },
               "next": {
                 "title": "Chapter 13",
-                "permalink": "/docs/module5/chapter13"
+                "permalink": "/AI-book/docs/module5/chapter13"
               }
             },
             {
@@ -503,7 +503,7 @@
               "source": "@site/docs/module5/chapter13.mdx",
               "sourceDirName": "module5",
               "slug": "/module5/chapter13",
-              "permalink": "/docs/module5/chapter13",
+              "permalink": "/AI-book/docs/module5/chapter13",
               "draft": false,
               "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module5/chapter13.mdx",
               "tags": [],
@@ -518,7 +518,7 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Chapter 12",
-                "permalink": "/docs/module5/chapter12"
+                "permalink": "/AI-book/docs/module5/chapter12"
               }
             },
             {
@@ -529,7 +529,7 @@
               "source": "@site/docs/module5/index.mdx",
               "sourceDirName": "module5",
               "slug": "/module5/",
-              "permalink": "/docs/module5/",
+              "permalink": "/AI-book/docs/module5/",
               "draft": false,
               "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module5/index.mdx",
               "tags": [],
@@ -544,11 +544,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Chapter 10",
-                "permalink": "/docs/module4/chapter10"
+                "permalink": "/AI-book/docs/module4/chapter10"
               },
               "next": {
                 "title": "Chapter 11",
-                "permalink": "/docs/module5/chapter11"
+                "permalink": "/AI-book/docs/module5/chapter11"
               }
             }
           ],
@@ -679,7 +679,7 @@
       "blogPosts": [],
       "blogListPaginated": [],
       "blogTags": {},
-      "blogTagsListPath": "/blog/tags",
+      "blogTagsListPath": "/AI-book/blog/tags",
       "blogTagsPaginated": []
     }
   },
@@ -687,7 +687,7 @@
     "default": [
       {
         "type": "jsx",
-        "permalink": "/",
+        "permalink": "/AI-book/",
         "source": "@site/src/pages/index.js"
       }
     ]

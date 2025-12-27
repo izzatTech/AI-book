@@ -3,157 +3,157 @@ import ComponentCreator from '@docusaurus/ComponentCreator';
 
 export default [
   {
-    path: '/__docusaurus/debug',
-    component: ComponentCreator('/__docusaurus/debug', 'd42'),
+    path: '/AI-book/__docusaurus/debug',
+    component: ComponentCreator('/AI-book/__docusaurus/debug', '02c'),
     exact: true
   },
   {
-    path: '/__docusaurus/debug/config',
-    component: ComponentCreator('/__docusaurus/debug/config', '45f'),
+    path: '/AI-book/__docusaurus/debug/config',
+    component: ComponentCreator('/AI-book/__docusaurus/debug/config', 'fc8'),
     exact: true
   },
   {
-    path: '/__docusaurus/debug/content',
-    component: ComponentCreator('/__docusaurus/debug/content', '1da'),
+    path: '/AI-book/__docusaurus/debug/content',
+    component: ComponentCreator('/AI-book/__docusaurus/debug/content', 'c3b'),
     exact: true
   },
   {
-    path: '/__docusaurus/debug/globalData',
-    component: ComponentCreator('/__docusaurus/debug/globalData', '185'),
+    path: '/AI-book/__docusaurus/debug/globalData',
+    component: ComponentCreator('/AI-book/__docusaurus/debug/globalData', '0ee'),
     exact: true
   },
   {
-    path: '/__docusaurus/debug/metadata',
-    component: ComponentCreator('/__docusaurus/debug/metadata', '889'),
+    path: '/AI-book/__docusaurus/debug/metadata',
+    component: ComponentCreator('/AI-book/__docusaurus/debug/metadata', 'f61'),
     exact: true
   },
   {
-    path: '/__docusaurus/debug/registry',
-    component: ComponentCreator('/__docusaurus/debug/registry', '4ac'),
+    path: '/AI-book/__docusaurus/debug/registry',
+    component: ComponentCreator('/AI-book/__docusaurus/debug/registry', 'dbb'),
     exact: true
   },
   {
-    path: '/__docusaurus/debug/routes',
-    component: ComponentCreator('/__docusaurus/debug/routes', '4f2'),
+    path: '/AI-book/__docusaurus/debug/routes',
+    component: ComponentCreator('/AI-book/__docusaurus/debug/routes', 'd48'),
     exact: true
   },
   {
-    path: '/docs',
-    component: ComponentCreator('/docs', '6b5'),
+    path: '/AI-book/docs',
+    component: ComponentCreator('/AI-book/docs', '88f'),
     routes: [
       {
-        path: '/docs/module1/',
-        component: ComponentCreator('/docs/module1/', '024'),
+        path: '/AI-book/docs/module1/',
+        component: ComponentCreator('/AI-book/docs/module1/', '3b7'),
         exact: true,
         sidebar: "tutorialSidebar"
       },
       {
-        path: '/docs/module1/chapter1',
-        component: ComponentCreator('/docs/module1/chapter1', 'e7b'),
+        path: '/AI-book/docs/module1/chapter1',
+        component: ComponentCreator('/AI-book/docs/module1/chapter1', '7c6'),
         exact: true,
         sidebar: "tutorialSidebar"
       },
       {
-        path: '/docs/module1/chapter2',
-        component: ComponentCreator('/docs/module1/chapter2', '312'),
+        path: '/AI-book/docs/module1/chapter2',
+        component: ComponentCreator('/AI-book/docs/module1/chapter2', '190'),
         exact: true,
         sidebar: "tutorialSidebar"
       },
       {
-        path: '/docs/module2/',
-        component: ComponentCreator('/docs/module2/', '77a'),
+        path: '/AI-book/docs/module2/',
+        component: ComponentCreator('/AI-book/docs/module2/', '612'),
         exact: true,
         sidebar: "tutorialSidebar"
       },
       {
-        path: '/docs/module2/chapter3',
-        component: ComponentCreator('/docs/module2/chapter3', '109'),
+        path: '/AI-book/docs/module2/chapter3',
+        component: ComponentCreator('/AI-book/docs/module2/chapter3', '1cd'),
         exact: true,
         sidebar: "tutorialSidebar"
       },
       {
-        path: '/docs/module2/chapter4',
-        component: ComponentCreator('/docs/module2/chapter4', 'c99'),
+        path: '/AI-book/docs/module2/chapter4',
+        component: ComponentCreator('/AI-book/docs/module2/chapter4', 'cf0'),
         exact: true,
         sidebar: "tutorialSidebar"
       },
       {
-        path: '/docs/module2/chapter5',
-        component: ComponentCreator('/docs/module2/chapter5', '771'),
+        path: '/AI-book/docs/module2/chapter5',
+        component: ComponentCreator('/AI-book/docs/module2/chapter5', '034'),
         exact: true,
         sidebar: "tutorialSidebar"
       },
       {
-        path: '/docs/module3/',
-        component: ComponentCreator('/docs/module3/', '73e'),
+        path: '/AI-book/docs/module3/',
+        component: ComponentCreator('/AI-book/docs/module3/', 'f24'),
         exact: true,
         sidebar: "tutorialSidebar"
       },
       {
-        path: '/docs/module3/chapter6',
-        component: ComponentCreator('/docs/module3/chapter6', '9f3'),
+        path: '/AI-book/docs/module3/chapter6',
+        component: ComponentCreator('/AI-book/docs/module3/chapter6', '7a6'),
         exact: true,
         sidebar: "tutorialSidebar"
       },
       {
-        path: '/docs/module3/chapter7',
-        component: ComponentCreator('/docs/module3/chapter7', '9cf'),
+        path: '/AI-book/docs/module3/chapter7',
+        component: ComponentCreator('/AI-book/docs/module3/chapter7', '3d3'),
         exact: true,
         sidebar: "tutorialSidebar"
       },
       {
-        path: '/docs/module4/',
-        component: ComponentCreator('/docs/module4/', 'fd1'),
+        path: '/AI-book/docs/module4/',
+        component: ComponentCreator('/AI-book/docs/module4/', 'bef'),
         exact: true,
         sidebar: "tutorialSidebar"
       },
       {
-        path: '/docs/module4/chapter10',
-        component: ComponentCreator('/docs/module4/chapter10', '42c'),
+        path: '/AI-book/docs/module4/chapter10',
+        component: ComponentCreator('/AI-book/docs/module4/chapter10', 'd1f'),
         exact: true,
         sidebar: "tutorialSidebar"
       },
       {
-        path: '/docs/module4/chapter8',
-        component: ComponentCreator('/docs/module4/chapter8', '75c'),
+        path: '/AI-book/docs/module4/chapter8',
+        component: ComponentCreator('/AI-book/docs/module4/chapter8', '76c'),
         exact: true,
         sidebar: "tutorialSidebar"
       },
       {
-        path: '/docs/module4/chapter9',
-        component: ComponentCreator('/docs/module4/chapter9', 'd3e'),
+        path: '/AI-book/docs/module4/chapter9',
+        component: ComponentCreator('/AI-book/docs/module4/chapter9', '6ae'),
         exact: true,
         sidebar: "tutorialSidebar"
       },
       {
-        path: '/docs/module5/',
-        component: ComponentCreator('/docs/module5/', '9ac'),
+        path: '/AI-book/docs/module5/',
+        component: ComponentCreator('/AI-book/docs/module5/', '8f3'),
         exact: true,
         sidebar: "tutorialSidebar"
       },
       {
-        path: '/docs/module5/chapter11',
-        component: ComponentCreator('/docs/module5/chapter11', '9d3'),
+        path: '/AI-book/docs/module5/chapter11',
+        component: ComponentCreator('/AI-book/docs/module5/chapter11', '79a'),
         exact: true,
         sidebar: "tutorialSidebar"
       },
       {
-        path: '/docs/module5/chapter12',
-        component: ComponentCreator('/docs/module5/chapter12', '437'),
+        path: '/AI-book/docs/module5/chapter12',
+        component: ComponentCreator('/AI-book/docs/module5/chapter12', '551'),
         exact: true,
         sidebar: "tutorialSidebar"
       },
       {
-        path: '/docs/module5/chapter13',
-        component: ComponentCreator('/docs/module5/chapter13', '69b'),
+        path: '/AI-book/docs/module5/chapter13',
+        component: ComponentCreator('/AI-book/docs/module5/chapter13', '157'),
         exact: true,
         sidebar: "tutorialSidebar"
       }
     ]
   },
   {
-    path: '/',
-    component: ComponentCreator('/', '4a6'),
+    path: '/AI-book/',
+    component: ComponentCreator('/AI-book/', 'a3f'),
     exact: true
   },
   {

@@ -16,19 +16,19 @@
           {
             "type": "link",
             "label": "Module 1 Overview",
-            "href": "/docs/module1/",
+            "href": "/AI-book/docs/module1/",
             "docId": "module1/module1-overview"
           },
           {
             "type": "link",
             "label": "Chapter 1",
-            "href": "/docs/module1/chapter1",
+            "href": "/AI-book/docs/module1/chapter1",
             "docId": "module1/chapter1"
           },
           {
             "type": "link",
             "label": "Chapter 2",
-            "href": "/docs/module1/chapter2",
+            "href": "/AI-book/docs/module1/chapter2",
             "docId": "module1/chapter2"
           }
         ],
@@ -42,25 +42,25 @@
           {
             "type": "link",
             "label": "Module 2 Overview",
-            "href": "/docs/module2/",
+            "href": "/AI-book/docs/module2/",
             "docId": "module2/module2-overview"
           },
           {
             "type": "link",
             "label": "Chapter 3",
-            "href": "/docs/module2/chapter3",
+            "href": "/AI-book/docs/module2/chapter3",
             "docId": "module2/chapter3"
           },
           {
             "type": "link",
             "label": "Chapter 4",
-            "href": "/docs/module2/chapter4",
+            "href": "/AI-book/docs/module2/chapter4",
             "docId": "module2/chapter4"
           },
           {
             "type": "link",
             "label": "Chapter 5",
-            "href": "/docs/module2/chapter5",
+            "href": "/AI-book/docs/module2/chapter5",
             "docId": "module2/chapter5"
           }
         ],
@@ -74,19 +74,19 @@
           {
             "type": "link",
             "label": "Module 3 Overview",
-            "href": "/docs/module3/",
+            "href": "/AI-book/docs/module3/",
             "docId": "module3/module3-overview"
           },
           {
             "type": "link",
             "label": "Chapter 6",
-            "href": "/docs/module3/chapter6",
+            "href": "/AI-book/docs/module3/chapter6",
             "docId": "module3/chapter6"
           },
           {
             "type": "link",
             "label": "Chapter 7",
-            "href": "/docs/module3/chapter7",
+            "href": "/AI-book/docs/module3/chapter7",
             "docId": "module3/chapter7"
           }
         ],
@@ -100,25 +100,25 @@
           {
             "type": "link",
             "label": "Module 4 Overview",
-            "href": "/docs/module4/",
+            "href": "/AI-book/docs/module4/",
             "docId": "module4/module4-overview"
           },
           {
             "type": "link",
             "label": "Chapter 8",
-            "href": "/docs/module4/chapter8",
+            "href": "/AI-book/docs/module4/chapter8",
             "docId": "module4/chapter8"
           },
           {
             "type": "link",
             "label": "Chapter 9",
-            "href": "/docs/module4/chapter9",
+            "href": "/AI-book/docs/module4/chapter9",
             "docId": "module4/chapter9"
           },
           {
             "type": "link",
             "label": "Chapter 10",
-            "href": "/docs/module4/chapter10",
+            "href": "/AI-book/docs/module4/chapter10",
             "docId": "module4/chapter10"
           }
         ],
@@ -132,25 +132,25 @@
           {
             "type": "link",
             "label": "Module 5 Overview",
-            "href": "/docs/module5/",
+            "href": "/AI-book/docs/module5/",
             "docId": "module5/module5-overview"
           },
           {
             "type": "link",
             "label": "Chapter 11",
-            "href": "/docs/module5/chapter11",
+            "href": "/AI-book/docs/module5/chapter11",
             "docId": "module5/chapter11"
           },
           {
             "type": "link",
             "label": "Chapter 12",
-            "href": "/docs/module5/chapter12",
+            "href": "/AI-book/docs/module5/chapter12",
             "docId": "module5/chapter12"
           },
           {
             "type": "link",
             "label": "Chapter 13",
-            "href": "/docs/module5/chapter13",
+            "href": "/AI-book/docs/module5/chapter13",
             "docId": "module5/chapter13"
           }
         ],

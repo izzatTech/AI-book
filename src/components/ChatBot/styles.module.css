@@ -1,0 +1,133 @@
+/* src/components/ChatBot/styles.module.css */
+
+.chatButton {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: var(--ifm-color-primary);
+    color: white;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    transition: transform 0.2s ease-in-out;
+}
+
+.chatButton:hover {
+    transform: scale(1.1);
+}
+
+.chatWindow {
+    position: fixed;
+    bottom: 100px;
+    right: 30px;
+    width: 370px;
+    max-width: 90vw;
+    height: 500px;
+    max-height: 70vh;
+    background-color: var(--ifm-background-color);
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--ifm-color-emphasis-300);
+}
+
+.chatHeader {
+    padding: 15px;
+    background-color: var(--ifm-color-primary-dark);
+    color: white;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.closeButton {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.messageList {
+    flex-grow: 1;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.message {
+    padding: 10px 15px;
+    border-radius: 20px;
+    max-width: 80%;
+    word-wrap: break-word;
+}
+
+.userMessage {
+    background-color: var(--ifm-color-primary);
+    color: white;
+    align-self: flex-end;
+    border-bottom-right-radius: 5px;
+}
+
+.botMessage {
+    background-color: var(--ifm-color-emphasis-200);
+    color: var(--ifm-font-color-base);
+    align-self: flex-start;
+    border-bottom-left-radius: 5px;
+}
+
+.chatInputForm {
+    display: flex;
+    padding: 15px;
+    border-top: 1px solid var(--ifm-color-emphasis-300);
+    background-color: var(--ifm-background-surface-color);
+}
+
+.chatInput {
+    flex-grow: 1;
+    border: 1px solid var(--ifm-color-emphasis-300);
+    border-radius: 20px;
+    padding: 10px 15px;
+    margin-right: 10px;
+    background-color: var(--ifm-background-color);
+    color: var(--ifm-font-color-base);
+}
+
+.sendButton {
+    border: none;
+    background-color: var(--ifm-color-primary);
+    color: white;
+    border-radius: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.sendButton:disabled {
+    background-color: var(--ifm-color-emphasis-500);
+    cursor: not-allowed;
+}
+
+.askSelectedButton {
+    position: fixed;
+    z-index: 1001; /* Above other elements */
+    background-color: var(--ifm-color-primary-darker);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}

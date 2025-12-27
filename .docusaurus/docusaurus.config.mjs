@@ -6,13 +6,13 @@
 export default {
   "title": "Physical AI & Humanoid Robotics",
   "tagline": "A Comprehensive Guide to Physical AI and Humanoid Robots",
-  "url": "https://your-docusaurus-test-site.com",
-  "baseUrl": "/",
+  "url": "https://izzatTech.github.io",
+  "baseUrl": "/AI-book/",
   "onBrokenLinks": "throw",
   "onBrokenMarkdownLinks": "warn",
   "favicon": "img/favicon.ico",
   "organizationName": "izzatTech",
-  "projectName": "Physical AI & Humanoid Robotics",
+  "projectName": "AI-book",
   "i18n": {
     "defaultLocale": "en",
     "locales": [

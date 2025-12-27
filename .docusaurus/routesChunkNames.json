@@ -1,131 +1,131 @@
 {
-  "/__docusaurus/debug-d42": {
+  "/AI-book/__docusaurus/debug-02c": {
     "__comp": "__comp---theme-debug-config-23-a-2ff",
     "__context": {
-      "plugin": "plugin---docusaurus-debug-7-be-23b"
+      "plugin": "plugin---ai-book-docusaurus-debug-7-be-934"
     }
   },
-  "/__docusaurus/debug/config-45f": {
+  "/AI-book/__docusaurus/debug/config-fc8": {
     "__comp": "__comp---theme-debug-config-23-a-2ff",
     "__context": {
-      "plugin": "plugin---docusaurus-debug-7-be-23b"
+      "plugin": "plugin---ai-book-docusaurus-debug-7-be-934"
     }
   },
-  "/__docusaurus/debug/content-1da": {
+  "/AI-book/__docusaurus/debug/content-c3b": {
     "__comp": "__comp---theme-debug-contentba-8-ce7",
     "__context": {
-      "plugin": "plugin---docusaurus-debug-7-be-23b"
+      "plugin": "plugin---ai-book-docusaurus-debug-7-be-934"
     },
-    "allContent": "allContent---docusaurus-debug-content-246-9aa"
+    "allContent": "allContent---ai-book-docusaurus-debug-content-246-b76"
   },
-  "/__docusaurus/debug/globalData-185": {
+  "/AI-book/__docusaurus/debug/globalData-0ee": {
     "__comp": "__comp---theme-debug-global-dataede-0fa",
     "__context": {
-      "plugin": "plugin---docusaurus-debug-7-be-23b"
+      "plugin": "plugin---ai-book-docusaurus-debug-7-be-934"
     }
   },
-  "/__docusaurus/debug/metadata-889": {
+  "/AI-book/__docusaurus/debug/metadata-f61": {
     "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
     "__context": {
-      "plugin": "plugin---docusaurus-debug-7-be-23b"
+      "plugin": "plugin---ai-book-docusaurus-debug-7-be-934"
     }
   },
-  "/__docusaurus/debug/registry-4ac": {
+  "/AI-book/__docusaurus/debug/registry-dbb": {
     "__comp": "__comp---theme-debug-registry-679-501",
     "__context": {
-      "plugin": "plugin---docusaurus-debug-7-be-23b"
+      "plugin": "plugin---ai-book-docusaurus-debug-7-be-934"
     }
   },
-  "/__docusaurus/debug/routes-4f2": {
+  "/AI-book/__docusaurus/debug/routes-d48": {
     "__comp": "__comp---theme-debug-routes-946-699",
     "__context": {
-      "plugin": "plugin---docusaurus-debug-7-be-23b"
+      "plugin": "plugin---ai-book-docusaurus-debug-7-be-934"
     }
   },
-  "/docs-6b5": {
+  "/AI-book/docs-88f": {
     "__comp": "__comp---theme-doc-page-1-be-9be",
     "__context": {
-      "plugin": "plugin---docs-19-e-f03"
+      "plugin": "plugin---ai-book-docs-19-e-466"
     },
-    "versionMetadata": "versionMetadata---docs-935-398"
+    "versionMetadata": "versionMetadata---ai-book-docs-935-f7c"
   },
-  "/docs/module1/-024": {
+  "/AI-book/docs/module1/-3b7": {
     "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-module-1-04-b-c76"
+    "content": "content---ai-book-docs-module-1-04-b-211"
   },
-  "/docs/module1/chapter1-e7b": {
+  "/AI-book/docs/module1/chapter1-7c6": {
     "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-module-1-chapter-1038-390"
+    "content": "content---ai-book-docs-module-1-chapter-1038-6f7"
   },
-  "/docs/module1/chapter2-312": {
+  "/AI-book/docs/module1/chapter2-190": {
     "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-module-1-chapter-268-c-8c8"
+    "content": "content---ai-book-docs-module-1-chapter-268-c-b79"
   },
-  "/docs/module2/-77a": {
+  "/AI-book/docs/module2/-612": {
     "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-module-2-d-2-e-aa0"
+    "content": "content---ai-book-docs-module-2-d-2-e-876"
   },
-  "/docs/module2/chapter3-109": {
+  "/AI-book/docs/module2/chapter3-1cd": {
     "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-module-2-chapter-3-f-8-f-6a0"
+    "content": "content---ai-book-docs-module-2-chapter-3-f-8-f-6b9"
   },
-  "/docs/module2/chapter4-c99": {
+  "/AI-book/docs/module2/chapter4-cf0": {
     "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-module-2-chapter-4-c-04-98c"
+    "content": "content---ai-book-docs-module-2-chapter-4-c-04-1ba"
   },
-  "/docs/module2/chapter5-771": {
+  "/AI-book/docs/module2/chapter5-034": {
     "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-module-2-chapter-577-a-a0b"
+    "content": "content---ai-book-docs-module-2-chapter-577-a-e04"
   },
-  "/docs/module3/-73e": {
+  "/AI-book/docs/module3/-f24": {
     "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-module-3-2-e-9-26e"
+    "content": "content---ai-book-docs-module-3-2-e-9-359"
   },
-  "/docs/module3/chapter6-9f3": {
+  "/AI-book/docs/module3/chapter6-7a6": {
     "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-module-3-chapter-6811-bc2"
+    "content": "content---ai-book-docs-module-3-chapter-6811-abd"
   },
-  "/docs/module3/chapter7-9cf": {
+  "/AI-book/docs/module3/chapter7-3d3": {
     "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-module-3-chapter-71-d-3-ef4"
+    "content": "content---ai-book-docs-module-3-chapter-71-d-3-3f8"
   },
-  "/docs/module4/-fd1": {
+  "/AI-book/docs/module4/-bef": {
     "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-module-4-9-b-8-bda"
+    "content": "content---ai-book-docs-module-4-9-b-8-bc4"
   },
-  "/docs/module4/chapter10-42c": {
+  "/AI-book/docs/module4/chapter10-d1f": {
     "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-module-4-chapter-1096-b-f91"
+    "content": "content---ai-book-docs-module-4-chapter-1096-b-6b1"
   },
-  "/docs/module4/chapter8-75c": {
+  "/AI-book/docs/module4/chapter8-76c": {
     "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-module-4-chapter-8-a-8-a-0e1"
+    "content": "content---ai-book-docs-module-4-chapter-8-a-8-a-ae8"
   },
-  "/docs/module4/chapter9-d3e": {
+  "/AI-book/docs/module4/chapter9-6ae": {
     "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-module-4-chapter-977-a-7ae"
+    "content": "content---ai-book-docs-module-4-chapter-977-a-119"
   },
-  "/docs/module5/-9ac": {
+  "/AI-book/docs/module5/-8f3": {
     "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-module-5-ca-0-21c"
+    "content": "content---ai-book-docs-module-5-ca-0-1df"
   },
-  "/docs/module5/chapter11-9d3": {
+  "/AI-book/docs/module5/chapter11-79a": {
     "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-module-5-chapter-11-c-67-c61"
+    "content": "content---ai-book-docs-module-5-chapter-11-c-67-148"
   },
-  "/docs/module5/chapter12-437": {
+  "/AI-book/docs/module5/chapter12-551": {
     "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-module-5-chapter-126-b-5-0f6"
+    "content": "content---ai-book-docs-module-5-chapter-126-b-5-f80"
   },
-  "/docs/module5/chapter13-69b": {
+  "/AI-book/docs/module5/chapter13-157": {
     "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-module-5-chapter-131-fa-15f"
+    "content": "content---ai-book-docs-module-5-chapter-131-fa-383"
   },
-  "/-4a6": {
+  "/AI-book/-a3f": {
     "__comp": "__comp---site-src-pages-index-jsc-4-f-f99",
     "__context": {
-      "plugin": "plugin---404-c02"
+      "plugin": "plugin---ai-book-404-08a"
     },
-    "config": "config---5-e-9-4f3"
+    "config": "config---ai-book-5-e-9-18e"
   }
 }
